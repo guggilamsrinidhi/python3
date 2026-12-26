@@ -17,7 +17,7 @@ Technologies Used
 
 Project Links
 
-- GitHub: https://github.com/sripriyamallari/python-functions-and-dictionaries
+- GitHub: https:https://github.com/guggilamsrinidhi/python3/tree/main
 - Google Colab:https://colab.research.google.com/drive/1MCZ_6pAjTa32bUoQzJimoHMMoZbUw6lR?usp=sharing
 
 Author
